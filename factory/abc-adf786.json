@@ -1,0 +1,16 @@
+{
+	"name": "abc-adf786",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "swedencentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3639af0a-0e06-4984-a6a2-7fdc4fa0f159",
+		"tenantId": "c933a621-7ee6-4d23-b183-5879f48566b9"
+	}
+}

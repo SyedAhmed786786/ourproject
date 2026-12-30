@@ -1,0 +1,12 @@
+{
+	"name": "ls_feature_test_sink",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://storagelearninggrs.dfs.core.windows.net/",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDgzRjI1RUEzLTc3NjEtNDdDMS04N0E4LTdBRDE0MkI5MUZBQl9lZjgxNWRhYS0wZTk1LTRkNmItOWU1ZS02ZTVkMzM3MDdjMDIiDQp9"
+		}
+	}
+}

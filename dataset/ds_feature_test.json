@@ -1,0 +1,35 @@
+{
+	"name": "ds_feature_test",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_feature_test",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "raw-data1"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "Field1",
+				"type": "String"
+			},
+			{
+				"name": "Field2",
+				"type": "String"
+			},
+			{
+				"name": "Field3",
+				"type": "String"
+			}
+		]
+	}
+}
